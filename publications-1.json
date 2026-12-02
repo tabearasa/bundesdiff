@@ -1,6 +1,78 @@
 {
-"fetched": "2026-11-30T01:30",
+"fetched": "2026-12-02T15:41",
 "publications": [
+{
+"teil": "1",
+"year": 2026,
+"number": "364",
+"title": "Gesetz zur Stärkung der Cybersicherheit",
+"date": "2026-12-02",
+"typ": "Gesetz",
+"initiant": "Bundesministerium des Innern",
+"fundstelle": "BGBl. 2026 I Nr. 364 vom 02.12.2026",
+"sachgebiet": "Öffentliche Informationstechnik; Datenschutz; Elektrizität und Gas; Bundesgrenzschutz, Bundespolizei; Bundeskriminalpolizei",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/364"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "363",
+"title": "Erste Verordnung zur Änderung der Einwegkunststofffondsverordnung",
+"date": "2026-12-02",
+"typ": "Verordnung",
+"initiant": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+"fundstelle": "BGBl. 2026 I Nr. 363 vom 02.12.2026",
+"sachgebiet": "Umweltschutz",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/363"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "362",
+"title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
+"date": "2026-12-02",
+"typ": "Gesetz",
+"initiant": "Bundesministerium für Wirtschaft und Energie",
+"fundstelle": "BGBl. 2026 I Nr. 362 vom 02.12.2026",
+"sachgebiet": "Elektrizität und Gas",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/362"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "361",
+"title": "Gesetz zur Ausweitung der notariellen Online-Verfahren im Gesellschafts- und Registerrecht",
+"date": "2026-12-02",
+"typ": "Gesetz",
+"initiant": "Bundesministerium der Justiz und für Verbraucherschutz",
+"fundstelle": "BGBl. 2026 I Nr. 361 vom 02.12.2026",
+"sachgebiet": "Bürgerliches Gesetzbuch, Einführungsgesetz und zugehörige Gesetze; Recht der Aktiengesellschaften und der Kommanditgesellschaften auf Aktien; Recht der Gesellschaften mit beschränkter Haftung; Handelsgesetzbuch",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/361"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "360",
+"title": "Gesetz zur Stärkung der Rechte von Verletzten insbesondere schwerer Gewalt- und Sexualstraftaten auf psychosoziale Prozessbegleitung",
+"date": "2026-12-02",
+"typ": "Gesetz",
+"initiant": "Bundesministerium der Justiz und für Verbraucherschutz",
+"fundstelle": "BGBl. 2026 I Nr. 360 vom 02.12.2026",
+"sachgebiet": "Strafverfahren, Strafvollzug, Bundeszentralregister; Gerichtsverfassung",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/360"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "359",
+"title": "Drittes Gesetz zur Änderung des Brennstoffemissionshandelsgesetzes",
+"date": "2026-12-02",
+"typ": "Gesetz",
+"initiant": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+"fundstelle": "BGBl. 2026 I Nr. 359 vom 02.12.2026",
+"sachgebiet": "Umweltschutz",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/359"
+},
 {
 "teil": "1",
 "year": 2026,
@@ -5928,78 +6000,6 @@
 "fundstelle": "BGBl. 2025 I Nr. 251 vom 27.10.2025",
 "sachgebiet": "Sozialhilfe und Wohlfahrtswesen",
 "link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/251"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "250",
-"title": "Bekanntmachung der Neufassung der Geschäftsordnung des Deutschen Bundestages",
-"date": "2025-10-27",
-"typ": "Sonstiges",
-"initiant": "Deutscher Bundestag",
-"fundstelle": "BGBl. 2025 I Nr. 250 vom 27.10.2025",
-"sachgebiet": "Bundestag",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/250"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "249",
-"title": "Zweite Verordnung zur Änderung der Geräte- und Maschinenlärmschutzverordnung",
-"date": "2025-10-27",
-"typ": "Verordnung",
-"initiant": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
-"fundstelle": "BGBl. 2025 I Nr. 249 vom 27.10.2025",
-"sachgebiet": "Umweltschutz",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/249"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "248",
-"title": "Erstes Gesetz zur Änderung des Sanierungshilfengesetzes",
-"date": "2025-10-23",
-"typ": "Gesetz",
-"initiant": "Bundesministerium der Finanzen",
-"fundstelle": "BGBl. 2025 I Nr. 248 vom 23.10.2025",
-"sachgebiet": "Finanzausgleich zwischen Bund und Ländern",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/248"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "247",
-"title": "Gesetz zur Ausführung von Artikel 109 Absatz 3 Satz 6 und Satz 7 des Grundgesetzes und zur Änderung anderer Gesetze",
-"date": "2025-10-23",
-"typ": "Gesetz",
-"initiant": "Bundesministerium der Finanzen",
-"fundstelle": "BGBl. 2025 I Nr. 247 vom 23.10.2025",
-"sachgebiet": "Vereinigung Europas, Europaunion; Bundeshaushalt; Einzelne staats- und verfassungsrechtliche Rechtsvorschriften zum Grundgesetz",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/247"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "246",
-"title": "Gesetz zur Finanzierung von Infrastrukturinvestitionen von Ländern und Kommunen",
-"date": "2025-10-23",
-"typ": "Gesetz",
-"initiant": "Bundesministerium der Finanzen",
-"fundstelle": "BGBl. 2025 I Nr. 246 vom 23.10.2025",
-"sachgebiet": "Finanzausgleich zwischen Bund und Ländern",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/246"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "245",
-"title": "Achtundfünfzigste Verordnung zur Änderung der Zweihundertfünfundfünfzigsten Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Streckenführungen, Meldepunkten und Reiseflughöhen für Flüge nach Instrumentenflugregeln im kontrollierten Luftraum innerhalb der Bundesrepublik Deutschland)",
-"date": "2025-10-23",
-"typ": "Verordnung",
-"initiant": "Bundesaufsichtsamt für Flugsicherung",
-"fundstelle": "BGBl. 2025 I Nr. 245 vom 23.10.2025",
-"sachgebiet": "Luftverkehr",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/245"
 }
 ]
 }
