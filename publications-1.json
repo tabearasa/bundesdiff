@@ -1,6 +1,54 @@
 {
-"fetched": "2026-12-06T01:01",
+"fetched": "2026-12-08T06:28",
 "publications": [
+{
+"teil": "1",
+"year": 2026,
+"number": "369",
+"title": "Gesetz zur Anpassung des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes und des GAP-Konditionalitäten-Gesetzes an die Vorgaben der Verordnung (EU) 2025/2649 sowie zur Verbesserung des behördlichen Informationsaustauschs",
+"date": "2026-12-08",
+"typ": "Gesetz",
+"initiant": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+"fundstelle": "BGBl. 2026 I Nr. 369 vom 08.12.2026",
+"sachgebiet": "Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/369"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "368",
+"title": "Gesetz zum Markthochlauf nachhaltiger Flugkraftstoffe",
+"date": "2026-12-08",
+"typ": "Gesetz",
+"initiant": "Bundesministerium für Verkehr",
+"fundstelle": "BGBl. 2026 I Nr. 368 vom 08.12.2026",
+"sachgebiet": "Luftverkehr",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/368"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "367",
+"title": "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)",
+"date": "2026-12-07",
+"typ": "Sonstiges",
+"initiant": "Bundesministerium der Finanzen",
+"fundstelle": "BGBl. 2026 I Nr. 367 vom 07.12.2026",
+"sachgebiet": "Ausprägung von Euro-Münzen",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/367"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "366",
+"title": "Elfte Verordnung zur Änderung der Elektro- und Elektronikgerätegesetz-Batterierecht-Durchführungsgesetz-Gebührenverordnung",
+"date": "2026-12-07",
+"typ": "Verordnung",
+"initiant": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+"fundstelle": "BGBl. 2026 I Nr. 366 vom 07.12.2026",
+"sachgebiet": "Umweltschutz",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/366"
+},
 {
 "teil": "1",
 "year": 2026,
@@ -5952,54 +6000,6 @@
 "fundstelle": "BGBl. 2025 I Nr. 256 vom 29.10.2025",
 "sachgebiet": "Staatsangehörigkeit; Ausländerrecht; Pass-, Ausweis- und Meldewesen",
 "link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/256"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "255",
-"title": "Gesetz zur Änderung des Finanzausgleichsgesetzes 2025",
-"date": "2025-10-29",
-"typ": "Gesetz",
-"initiant": "Bundesministerium der Finanzen",
-"fundstelle": "BGBl. 2025 I Nr. 255 vom 29.10.2025",
-"sachgebiet": "Finanzausgleich zwischen Bund und Ländern",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/255"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "254",
-"title": "Erste Verordnung zur Änderung der Hundertsechsunddreißigsten Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Instrumentenflugregeln zum und vom Verkehrsflughafen Braunschweig-Wolfsburg)",
-"date": "2025-10-29",
-"typ": "Verordnung",
-"initiant": "Bundesaufsichtsamt für Flugsicherung",
-"fundstelle": "BGBl. 2025 I Nr. 254 vom 29.10.2025",
-"sachgebiet": "Luftverkehr",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/254"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "253",
-"title": "Verordnung zur Korrektur der Koordinaten der Wegpunkte OTT und RDG in Durchführungsverordnungen zur Luftverkehrs-Ordnung",
-"date": "2025-10-27",
-"typ": "Verordnung",
-"initiant": "Bundesaufsichtsamt für Flugsicherung",
-"fundstelle": "BGBl. 2025 I Nr. 253 vom 27.10.2025",
-"sachgebiet": "Luftverkehr",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/253"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "252",
-"title": "Zweite Verordnung zur Änderung der Ukraine-Aufenthaltserlaubnis-Fortgeltungsverordnung",
-"date": "2025-10-27",
-"typ": "Verordnung",
-"initiant": "Bundesministerium des Innern",
-"fundstelle": "BGBl. 2025 I Nr. 252 vom 27.10.2025",
-"sachgebiet": "Ausländerrecht",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/252"
 }
 ]
 }
