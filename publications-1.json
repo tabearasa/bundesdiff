@@ -1,6 +1,54 @@
 {
-"fetched": "2026-12-10T08:22",
+"fetched": "2026-12-11T09:46",
 "publications": [
+{
+"teil": "1",
+"year": 2026,
+"number": "374",
+"title": "Verordnung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen nach dem Luftverkehrsgesetz auf das Luftfahrt-Bundesamt",
+"date": "2026-12-11",
+"typ": "Verordnung",
+"initiant": "Bundesministerium für Verkehr",
+"fundstelle": "BGBl. 2026 I Nr. 374 vom 11.12.2026",
+"sachgebiet": "Luftverkehr",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/374"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "373",
+"title": "Gesetz über die Neuregelung des Rechts des Bundesaufsichtsamtes für Flugsicherung",
+"date": "2026-12-11",
+"typ": "Gesetz",
+"initiant": "Bundesministerium für Verkehr",
+"fundstelle": "BGBl. 2026 I Nr. 373 vom 11.12.2026",
+"sachgebiet": "Luftverkehr",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/373"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "372",
+"title": "Gesetz zur Durchführung der unionsrechtlichen Vorschriften über die Europäische Brieftasche für die Digitale Identität sowie zur Änderung anderer Rechtsvorschriften",
+"date": "2026-12-11",
+"typ": "Gesetz",
+"initiant": "Bundesministerium für Digitales und Staatsmodernisierung",
+"fundstelle": "BGBl. 2026 I Nr. 372 vom 11.12.2026",
+"sachgebiet": "Allgemeines Fernmelderecht; Öffentliche Informationstechnik; Datenschutz; Personenstandswesen; Pass-, Ausweis- und Meldewesen; Statistik; Verwaltungsgebühren; Geldwäsche",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/372"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "371",
+"title": "Gesetz zur Einführung einer Frühstartrente",
+"date": "2026-12-11",
+"typ": "Gesetz",
+"initiant": "Bundesministerium der Finanzen",
+"fundstelle": "BGBl. 2026 I Nr. 371 vom 11.12.2026",
+"sachgebiet": "Allgemeines Steuerrecht; Besitz- und Verkehrsteuern, Vermögensabgaben; Finanzverwaltung; Sozialgesetzbuch",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/371"
+},
 {
 "teil": "1",
 "year": 2026,
@@ -5952,54 +6000,6 @@
 "fundstelle": "BGBl. 2025 I Nr. 261 vom 31.10.2025",
 "sachgebiet": "Außenwirtschaft im Allgemeinen",
 "link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/261"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "260",
-"title": "Verordnung zur Einführung eines einheitlichen EU-Rückkehrausweises sowie zur Änderung weiterer aufenthalts-, pass- und ausweisrechtlicher Vorschriften",
-"date": "2025-10-31",
-"typ": "Verordnung",
-"initiant": "Bundesministerium des Innern",
-"fundstelle": "BGBl. 2025 I Nr. 260 vom 31.10.2025",
-"sachgebiet": "Ausländerrecht; Pass-, Ausweis- und Meldewesen",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/260"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "259",
-"title": "Gesetz über die Einführung einer bundeseinheitlichen Pflegefachassistenzausbildung und zur Änderung weiterer Gesetze",
-"date": "2025-10-31",
-"typ": "Gesetz",
-"initiant": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend",
-"fundstelle": "BGBl. 2025 I Nr. 259 vom 31.10.2025",
-"sachgebiet": "Hebammen und Heilhilfsberufe; Berufliche Bildung; Kindergeld und Erziehungsgeld; Krankheitsbekämpfung, Impfwesen; Rotes Kreuz; Personalvertretungsrecht; Sozialhilfe und Wohlfahrtswesen; Sozialgesetzbuch",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/259"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "258",
-"title": "Gesetz zur Änderung des Abgeordnetengesetzes – Kürzung der Kostenpauschale und Erhöhung der Ordnungsgelder",
-"date": "2025-10-31",
-"typ": "Gesetz",
-"initiant": "Bundesministerium des Innern",
-"fundstelle": "BGBl. 2025 I Nr. 258 vom 31.10.2025",
-"sachgebiet": "Bundestag",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/258"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "257",
-"title": "Gesetz zur Beschleunigung des Wohnungsbaus und zur Wohnraumsicherung",
-"date": "2025-10-29",
-"typ": "Gesetz",
-"initiant": "Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen",
-"fundstelle": "BGBl. 2025 I Nr. 257 vom 29.10.2025",
-"sachgebiet": "Bauwesen",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/257"
 }
 ]
 }
