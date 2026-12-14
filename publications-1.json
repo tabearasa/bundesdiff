@@ -1,6 +1,18 @@
 {
-"fetched": "2026-12-13T08:00",
+"fetched": "2026-12-14T08:38",
 "publications": [
+{
+"teil": "1",
+"year": 2026,
+"number": "375",
+"title": "Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2027",
+"date": "2026-12-14",
+"typ": "Sonstiges",
+"initiant": "Bundesministerium für Arbeit und Soziales",
+"fundstelle": "BGBl. 2026 I Nr. 375 vom 14.12.2026",
+"sachgebiet": "Ergänzende Vorschriften zu den Rentenversicherungen",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/375"
+},
 {
 "teil": "1",
 "year": 2026,
@@ -5988,18 +6000,6 @@
 "fundstelle": "BGBl. 2025 I Nr. 262 vom 01.11.2025",
 "sachgebiet": "Personenstandswesen; Pass-, Ausweis- und Meldewesen",
 "link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/262"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "261",
-"title": "Zweiundzwanzigste Verordnung zur Änderung der Außenwirtschaftsverordnung",
-"date": "2025-10-31",
-"typ": "Verordnung",
-"initiant": "Bundesministerium für Wirtschaft und Energie",
-"fundstelle": "BGBl. 2025 I Nr. 261 vom 31.10.2025",
-"sachgebiet": "Außenwirtschaft im Allgemeinen",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/261"
 }
 ]
 }
