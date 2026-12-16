@@ -1,6 +1,30 @@
 {
-"fetched": "2026-12-15T14:43",
+"fetched": "2026-12-16T08:57",
 "publications": [
+{
+"teil": "1",
+"year": 2026,
+"number": "382",
+"title": "Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2027",
+"date": "2026-12-16",
+"typ": "Verordnung",
+"initiant": "Bundesministerium für Gesundheit",
+"fundstelle": "BGBl. 2026 I Nr. 382 vom 16.12.2026",
+"sachgebiet": "Sozialgesetzbuch",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/382"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "381",
+"title": "Anordnung zur Übertragung von Zuständigkeiten im Widerspruchsverfahren und die Vertretung der Bundesrepublik Deutschland bei Klagen aus dem Beamtenverhältnis von Beamten im Geschäftsbereich des Bundesministeriums der Finanzen",
+"date": "2026-12-16",
+"typ": "Sonstiges",
+"initiant": "Bundesministerium der Finanzen",
+"fundstelle": "BGBl. 2026 I Nr. 381 vom 16.12.2026",
+"sachgebiet": "Beamte",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/381"
+},
 {
 "teil": "1",
 "year": 2026,
@@ -5976,30 +6000,6 @@
 "fundstelle": "BGBl. 2025 I Nr. 269 vom 14.11.2025",
 "sachgebiet": "Apotheken- und Arzneimittelwesen, Gifte",
 "link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/269"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "268",
-"title": "Fünfte Verordnung zur Anpassung der Höhe des Mindestlohns",
-"date": "2025-11-07",
-"typ": "Verordnung",
-"initiant": "Bundesministerium für Arbeit und Soziales",
-"fundstelle": "BGBl. 2025 I Nr. 268 vom 07.11.2025",
-"sachgebiet": "Tarifvertrag und Mindestarbeitsbedingungen",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/268"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "267",
-"title": "Sechste Verordnung zur Änderung der Pflegepersonaluntergrenzen-Verordnung",
-"date": "2025-11-06",
-"typ": "Verordnung",
-"initiant": "Bundesministerium für Gesundheit",
-"fundstelle": "BGBl. 2025 I Nr. 267 vom 06.11.2025",
-"sachgebiet": "Sozialgesetzbuch",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/267"
 }
 ]
 }
