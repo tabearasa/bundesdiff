@@ -1,6 +1,30 @@
 {
-"fetched": "2026-12-17T00:58",
+"fetched": "2026-12-17T22:54",
 "publications": [
+{
+"teil": "1",
+"year": 2026,
+"number": "384",
+"title": "Verordnung zur Anpassung bankaufsichtlicher Vorschriften nach Einstellung des Millionenkreditmeldewesens nach dem Kreditwesengesetz",
+"date": "2026-12-17",
+"typ": "Verordnung",
+"initiant": "Bundesministerium der Finanzen",
+"fundstelle": "BGBl. 2026 I Nr. 384 vom 17.12.2026",
+"sachgebiet": "Zentrale öffentlich-rechtliche Kreditinstitute; Aufsichtsrechtliche Vorschriften",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/384"
+},
+{
+"teil": "1",
+"year": 2026,
+"number": "383",
+"title": "Gesetz zur Reform der Notfallversorgung",
+"date": "2026-12-17",
+"typ": "Gesetz",
+"initiant": "Bundesministerium für Gesundheit",
+"fundstelle": "BGBl. 2026 I Nr. 383 vom 17.12.2026",
+"sachgebiet": "Ergänzende Vorschriften zur Krankenversicherung; Künstlersozialversicherung; Genehmigungs- und überwachungsbedürftige Anlagen; Landwirte; Krankheitsbekämpfung, Impfwesen; Versicherungsaufsichtsrecht; Apotheken- und Arzneimittelwesen, Gifte; Arbeitsvertragsrecht; Sozialgesetzbuch",
+"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/383"
+},
 {
 "teil": "1",
 "year": 2026,
@@ -5976,30 +6000,6 @@
 "fundstelle": "BGBl. 2025 I Nr. 271 vom 14.11.2025",
 "sachgebiet": "Ausprägung von Euro-Münzen",
 "link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/271"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "270",
-"title": "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze „Aus dem Leben eines Taugenichts (Joseph von Eichendorff)“)",
-"date": "2025-11-14",
-"typ": "Sonstiges",
-"initiant": "Bundesministerium der Finanzen",
-"fundstelle": "BGBl. 2025 I Nr. 270 vom 14.11.2025",
-"sachgebiet": "Ausprägung von Euro-Münzen",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/270"
-},
-{
-"teil": "1",
-"year": 2025,
-"number": "269",
-"title": "Verordnung zur Steigerung der Effizienz der nach dem Arzneimittelgesetz zuständigen Bundesoberbehörden",
-"date": "2025-11-14",
-"typ": "Verordnung",
-"initiant": "Bundesministerium für Gesundheit",
-"fundstelle": "BGBl. 2025 I Nr. 269 vom 14.11.2025",
-"sachgebiet": "Apotheken- und Arzneimittelwesen, Gifte",
-"link": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/269"
 }
 ]
 }
